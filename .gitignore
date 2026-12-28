@@ -4,3 +4,6 @@ pictures/photo_6044146809984191520_y.jpg
 
 # macOS
 .DS_Store
+
+# Python cache
+__pycache__/
