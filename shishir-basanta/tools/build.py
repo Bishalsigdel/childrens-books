@@ -2,10 +2,34 @@
 """Builds ../index.html from story.py. Run art.py first for the images."""
 import html
 import os
+from urllib.parse import quote
 
 from story import CHAPTERS, CREDIT, MORAL, SUBTITLE, TITLE
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+
+# Pictures supplied by the user (in ../img). Scenes not listed here use the drawn SVG.
+PICTURES = {
+    "00_cover": "Gemini_Generated_Image_5287a23cebed010b.jpeg",
+    "01_family": "Gemini_Generated_Image_6afb61cb4efd6717.jpeg",
+    "02_window": "Gemini_Generated_Image_6afb61cb4efd6717 (1).jpeg",
+    "03_new_sparrow": "Gemini_Generated_Image_6afb61cb4efd6717 (2).jpeg",
+    "04_queen_sick": "Gemini_Generated_Image_6afb61cb4efd6717 (9).jpeg",
+    "05_ball_mirror": "Gemini_Generated_Image_6afb61cb4efd6717 (8).jpeg",
+    "06_false_story": "Gemini_Generated_Image_6afb61cb4efd6717 (7).jpeg",
+    "07_forest": "Gemini_Generated_Image_6afb61cb4efd6717 (6).jpeg",
+    "08_cold_night": "Gemini_Generated_Image_6afb61cb4efd6717 (5).jpeg",
+    "09_elephant": "Gemini_Generated_Image_6afb61cb4efd6717 (4).jpeg",
+    "10_snake": "Gemini_Generated_Image_6afb61cb4efd6717 (3).jpeg",
+}
+
+
+def img_src(name):
+    if name in PICTURES:
+        path = os.path.join(ROOT, "img", PICTURES[name])
+        assert os.path.exists(path), path
+        return "img/" + quote(PICTURES[name])
+    return f"img/{name}.svg"
 
 CSS = """
 @page { size: A4; margin: 18mm 18mm 20mm; }
@@ -55,7 +79,7 @@ def esc(s):
 
 
 def figure(img, cap):
-    return (f'<figure><img src="img/{img}.svg" alt="{html.escape(cap)}">'
+    return (f'<figure><img src="{img_src(img)}" alt="{html.escape(cap)}">'
             f'<figcaption>{esc(cap)}</figcaption></figure>')
 
 
@@ -64,7 +88,7 @@ def build():
            f'<meta name="viewport" content="width=device-width, initial-scale=1">'
            f'<title>{esc(TITLE)}</title><style>{CSS}</style></head><body><main class="book">']
     out.append(f'<section class="cover"><h1>{esc(TITLE)}</h1><p class="sub">{esc(SUBTITLE)}</p>'
-               f'<img src="img/00_cover.svg" alt="शिशिर र वसन्त"><div class="ornament">❖ ❖ ❖</div>'
+               f'<img src="{img_src("00_cover")}" alt="शिशिर र वसन्त"><div class="ornament">❖ ❖ ❖</div>'
                f'<p class="note">जाडो र वसन्तजस्तै दुई दाजुभाइको माया, साहस र मिलनको कथा</p></section>')
     for heading, img, cap, paras in CHAPTERS:
         out.append(f'<section class="chapter"><h2>{esc(heading)}</h2>')
