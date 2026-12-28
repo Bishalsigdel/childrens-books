@@ -29,6 +29,32 @@ LANGS = {
                head_font='Georgia, "Times New Roman", serif', line=1.75, img="img/fi"),
 }
 
+
+AUTHOR = "Bishal Sigdel"
+YEAR = 2026
+
+# Author line on the cover and the copyright notice at the end, per language.
+RIGHTS = {
+    "en": dict(by=f"Written by {AUTHOR}",
+               notice=[f"© {YEAR} {AUTHOR}. All rights reserved.",
+                       f"Text, story and illustrations of this book are the property of {AUTHOR}. "
+                       f"All copyright, publishing, translation, adaptation and distribution rights belong to {AUTHOR}.",
+                       "No part of this book may be copied, reproduced, published, sold, distributed or shared, "
+                       "in print or digital form, without the written permission of the author."]),
+    "ne": dict(by="लेखक: बिशाल सिग्देल (Bishal Sigdel)",
+               notice=[f"© {YEAR} बिशाल सिग्देल (Bishal Sigdel)। सर्वाधिकार सुरक्षित।",
+                       "यस पुस्तकको कथा, पाठ र चित्रहरू बिशाल सिग्देलको स्वामित्वमा छन्। प्रतिलिपि अधिकार, प्रकाशन, अनुवाद, "
+                       "रूपान्तरण र वितरणका सबै अधिकार लेखकमा सुरक्षित छन्।",
+                       "लेखकको लिखित अनुमतिबिना यस पुस्तकको कुनै पनि अंश छापा वा डिजिटल रूपमा प्रतिलिपि, पुनःउत्पादन, "
+                       "प्रकाशन, बिक्री, वितरण वा साझा गर्न पाइने छैन।"]),
+    "fi": dict(by=f"Kirjoittanut {AUTHOR}",
+               notice=[f"© {YEAR} {AUTHOR}. Kaikki oikeudet pidätetään.",
+                       f"Tämän kirjan tarina, teksti ja kuvitus ovat Bishal Sigdelin omaisuutta. Kaikki tekijänoikeudet sekä "
+                       f"julkaisu-, käännös-, mukautus- ja levitysoikeudet kuuluvat tekijälle.",
+                       "Mitään osaa tästä kirjasta ei saa kopioida, jäljentää, julkaista, myydä, levittää tai jakaa "
+                       "painettuna tai digitaalisesti ilman tekijän kirjallista lupaa."]),
+}
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 # Pictures supplied by the user, per picture folder, e.g. "01_home": "my_picture.jpeg".
@@ -85,6 +111,11 @@ figcaption { font-size: 11pt; color: #6a6a58; margin-top: 2mm; font-style: itali
   border: 2px dashed #e58a94; border-radius: 5mm; font-size: 14pt; line-height: 1.7;
 }
 .moral b { color: #c0303c; }
+.cover .author { font-size: 15pt; color: #2f7d3a; font-weight: 600; margin: 0 0 8mm; letter-spacing: .5px; }
+.rights { margin: 12mm auto 0; padding-top: 5mm; border-top: 1px solid #d8e8c0; max-width: 150mm;
+  font-size: 10pt; color: #6a6a58; line-height: 1.6; text-align: center; break-inside: avoid; }
+.rights p { font-size: 10pt; line-height: 1.6; text-align: center; margin: 0 0 2mm; }
+.rights p:first-child { font-weight: 700; color: #33402c; }
 .credit { margin-top: 10mm; font-size: 10.5pt; color: #8a8a78; line-height: 1.6; }
 @media print {
   body { background: none; }
@@ -106,13 +137,16 @@ def figure(img, cap):
 def build(code):
     global IMG
     L = LANGS[code]
+    R = RIGHTS[code]
     IMG = L["img"]
     S = L["story"]
     css = CSS.replace("BODYFONT", L["font"]).replace("HEADFONT", L["head_font"]).replace("LINEH", str(L["line"]))
     out = [f'<!DOCTYPE html><html lang="{L["lang"]}"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width, initial-scale=1">'
+           f'<meta name="author" content="{AUTHOR}">'
            f'<title>{esc(S.TITLE)}</title><style>{css}</style></head><body><main class="book">']
     out.append(f'<section class="cover"><h1>{L["h1"]}</h1><p class="sub">{esc(S.SUBTITLE)}</p>'
+               f'<p class="author">{esc(R["by"])}</p>'
                f'<img src="{img_src("00_cover")}" alt="{L["alt"]}"><div class="ornament">● ● ●</div>'
                f'<p class="note">{esc(S.TAGLINE)}</p></section>')
     for heading, img, cap, paras in S.CHAPTERS:
@@ -124,7 +158,8 @@ def build(code):
         out.append('</section>')
     out.append(f'<section class="end"><div class="ornament">● ● ●</div><div class="fin">{L["fin"]}</div>'
                f'<div class="moral"><b>{L["moral"]}</b> {esc(S.MORAL)}</div>'
-               f'<p class="credit">{esc(S.CREDIT)}</p></section>')
+               f'<p class="credit">{esc(S.CREDIT)}</p>'
+               f'<div class="rights">{"".join(f"<p>{esc(t)}</p>" for t in R["notice"])}</div></section>')
     out.append('</main></body></html>')
     with open(os.path.join(ROOT, L["out"]), "w", encoding="utf-8") as fh:
         fh.write("\n".join(out))
