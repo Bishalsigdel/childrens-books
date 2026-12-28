@@ -28,6 +28,61 @@ PICTURES = {
 }
 
 
+
+# Third set of user pictures (Dec 2026): one or more pictures per chapter.
+# chapter number -> [(paragraph index the picture follows, file in img/scenes, caption)].
+# Chapters listed here use only these pictures; the others keep their CHAPTERS picture.
+# img/scenes holds 1600px JPEG copies of the user's PNGs in img/ (made by tools/scenes.sh).
+SCENES = {
+    1: [(0, "Scene 01 - Royal family.jpg", "राजा, रानी र दुई राजकुमार शिशिर र वसन्त"),
+        (2, "Scene 28 - Evening story with the queen.jpg", "साँझ आमासँग कथा सुन्दै दुई राजकुमार")],
+    2: [(0, "Scene 02 - Queen watches sparrow nest.jpg", "झ्यालबाट भँगेराको गुँड हेर्दै रानी")],
+    3: [(1, "Scene 13 - New sparrow pushes the chicks.jpg", "नयाँ भँगेरीले बचेरालाई गुँडबाट धकेल्दै")],
+    4: [(0, "Scene 29 - King finds the queen weeping.jpg", "सिकारबाट फर्केका राजाले रानीलाई रोइरहेको देख्दै"),
+        (4, "Scene 03 - Queen_s worry and the king_s promise.jpg", "चिन्ताले थलिएकी रानी र वचन दिँदै राजा")],
+    5: [(0, "Scene 30 - The kingdom mourns.jpg", "रानीको मृत्युमा शोकमा डुबेको राज्य"),
+        (1, "Scene 31 - Ministers urge the king to remarry.jpg", "राजालाई फेरि बिहे गर्न बिन्ती गर्दै भारदारहरू"),
+        (2, "Scene 15 - The new queen arrives.jpg", "दरबारमा नयाँ रानीको आगमन")],
+    6: [(0, "Scene 32 - Stepmother watches the princes play.jpg", "बल खेलिरहेका राजकुमारहरूलाई झ्यालबाट हेर्दै नयाँ रानी"),
+        (0, "Scene 04 - Ball hits the mirror.jpg", "बल सीधै नयाँ रानीको ऐनामा")],
+    7: [(0, "Scene 16 - Shishir asks for the ball.jpg", "नयाँ रानीसँग नम्र भएर बल माग्दै शिशिर"),
+        (2, "Scene 14 - Stepmother_s lie to the king.jpg", "राजालाई झूटो कथा सुनाउँदै नयाँ रानी"),
+        (5, "Scene 33 - The king_s sleepless night.jpg", "धर्मसंकटमा परेर रातभरि निदाउन नसकेका राजा")],
+    8: [(1, "Scene 34 - The guards spare the princes.jpg", "राजकुमारको सट्टा मृगको सिकार गर्दै भारदारहरू"),
+        (2, "Scene 05 - Brothers left in the forest.jpg", "भारदारहरूले राजकुमारहरूलाई जंगलमा छोड्दै")],
+    9: [(1, "brothers in forest.jpg", "जाडो रातमा टाढा बलेको आगो देखाउँदै शिशिर"),
+        (2, "Scene 17 - Shishir chases the fire.jpg", "हिउँ नाघ्दै आगोतिर हिँडेको शिशिर")],
+    10: [(0, "Scene 06 - Elephant chooses Shishir.jpg", "सजिएको हात्तीले शिशिरलाई रोज्दै"),
+         (1, "Scene 35 - Shishir is crowned.jpg", "पुरोहितहरूले शिशिरलाई अभिषेक गरेर राजा बनाउँदै")],
+    11: [(1, "Scene 19 - Shishir and the queen talk at night.jpg", "रातमा रानीसँग कुरा गर्दै राजा शिशिर"),
+         (2, "Scene 07 - Shishir fights the serpent.jpg", "तरबार उठाएर सर्पसँग लड्दै शिशिर")],
+    12: [(1, "Scene 08 - The king who lived.jpg", "ढोका खोलेर निस्केका जीवित राजा र खुसी प्रजा")],
+    13: [(1, "Scene 18 - Basanta waits alone.jpg", "जंगलमा एक्लै दाइलाई पर्खँदै वसन्त"),
+         (2, "Scene 36 - Basanta calls for his brother.jpg", "\"दाइ!\" भन्दै दाइलाई बोलाउँदै वसन्त"),
+         (2, "Scene 20 - Basanta leaves the forest.jpg", "दाइलाई खोज्दै जंगलबाट निस्केको वसन्त")],
+    14: [(0, "Scene 21 - Basanta joins the merchant.jpg", "साहुको पसलमा पुगेको वसन्त"),
+         (2, "Scene 22 - The merchant turns cold.jpg", "धन र सन्तान पाएपछि वसन्तलाई हेला गर्ने साहु")],
+    15: [(0, "Scene 09 - Basanta sings in the forest.jpg", "वनमा गीत गाउँदै वसन्त, सुन्दै सिकारी राजा"),
+         (3, "Scene 37 - Basanta rides to the palace.jpg", "सिकारी राजासँग घोडा चढेर दरबार जाँदै वसन्त"),
+         (3, "Scene 23 - Basanta_s wedding.jpg", "राजकुमारीसँग वसन्तको बिहे")],
+    16: [(1, "Scene 24 - Basanta sends the servants back.jpg", "नोकरचाकर फर्काएर दुलहीसँग साहुकहाँ जाँदै वसन्त"),
+         (3, "Scene 25 - Merchant_s workers sew the sack.jpg", "छालाको बोरा सिलाउँदै साहुका कामदार"),
+         (3, "Scene 10 - Merchant_s betrayal.jpg", "वसन्तलाई बोरामा हालेर नदीमा फाल्दै लोभी साहु")],
+    18: [(0, "Scene 11 - Fishermen rescue Basanta.jpg", "बोरा खोल्दा भित्र वसन्त भेट्टाउँदै माझीहरू")],
+    19: [],
+    20: [(1, "Scene 26 - Basanta tells the story to the king.jpg", "कथा सुन्दै आँसु थाम्न नसकेका राजा शिशिर")],
+    21: [(0, "Scene 12 - Brothers reunite.jpg", "धेरै वर्षपछि दाजुभाइको मिलन"),
+         (3, "Scene 27 - The happy ending.jpg", "दाजुभाइ र परिवारको खुसीको दिन")],
+}
+
+
+def scene_figure(fname, cap):
+    path = os.path.join(ROOT, "img", "scenes", fname)
+    assert os.path.exists(path), path
+    return (f'<figure><img src="img/scenes/{quote(fname)}" alt="{html.escape(cap)}">'
+            f'<figcaption>{esc(cap)}</figcaption></figure>')
+
+
 def img_src(name):
     if name in PICTURES:
         path = os.path.join(ROOT, "img", PICTURES[name])
@@ -94,11 +149,15 @@ def build():
     out.append(f'<section class="cover"><h1>{esc(TITLE)}</h1><p class="sub">{esc(SUBTITLE)}</p>'
                f'<img src="{img_src("00_cover")}" alt="शिशिर र वसन्त"><div class="ornament">❖ ❖ ❖</div>'
                f'<p class="note">जाडो र वसन्तजस्तै दुई दाजुभाइको माया, साहस र मिलनको कथा</p></section>')
-    for heading, img, cap, paras in CHAPTERS:
+    for num, (heading, img, cap, paras) in enumerate(CHAPTERS, 1):
         out.append(f'<section class="chapter"><h2>{esc(heading)}</h2>')
         for i, para in enumerate(paras):
             out.append(f'<p>{esc(para)}</p>')
-            if i == 0 and img:
+            if num in SCENES:
+                for after, fname, scap in SCENES[num]:
+                    if after == i:
+                        out.append(scene_figure(fname, scap))
+            elif i == 0 and img:
                 out.append(figure(img, cap))
         out.append('</section>')
     out.append(f'<section class="end"><div class="ornament">❖ ❖ ❖</div><div class="fin">समाप्त</div>'

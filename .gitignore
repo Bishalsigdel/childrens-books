@@ -7,3 +7,12 @@ pictures/photo_6044146809984191520_y.jpg
 
 # Python cache
 __pycache__/
+
+# Full-size scene pictures (about 290 MB). The book uses the 1600px JPEG
+# copies in shishir-basanta/img/scenes, made by shishir-basanta/tools/scenes.sh.
+shishir-basanta/img/Agent Image - Scene *.png
+
+# Video build files and voice samples (rebuilt by the video scripts)
+watermelon-boy/video/_work/
+watermelon-boy/video/_scene/
+watermelon-boy/video/voice_samples/
