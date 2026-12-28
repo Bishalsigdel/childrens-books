@@ -10,17 +10,21 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 # Pictures supplied by the user (in ../img). Scenes not listed here use the drawn SVG.
 PICTURES = {
-    "00_cover": "Gemini_Generated_Image_5287a23cebed010b.jpeg",
-    "01_family": "Gemini_Generated_Image_6afb61cb4efd6717.jpeg",
-    "02_window": "Gemini_Generated_Image_6afb61cb4efd6717 (1).jpeg",
-    "03_new_sparrow": "Gemini_Generated_Image_6afb61cb4efd6717 (2).jpeg",
-    "04_queen_sick": "Gemini_Generated_Image_6afb61cb4efd6717 (9).jpeg",
-    "05_ball_mirror": "Gemini_Generated_Image_6afb61cb4efd6717 (8).jpeg",
-    "06_false_story": "Gemini_Generated_Image_6afb61cb4efd6717 (7).jpeg",
-    "07_forest": "Gemini_Generated_Image_6afb61cb4efd6717 (6).jpeg",
-    "08_cold_night": "Gemini_Generated_Image_6afb61cb4efd6717 (5).jpeg",
-    "09_elephant": "Gemini_Generated_Image_6afb61cb4efd6717 (4).jpeg",
-    "10_snake": "Gemini_Generated_Image_6afb61cb4efd6717 (3).jpeg",
+    "00_cover": "Gemini_Generated_Image_8fa2bd596abd4556.jpeg",
+    "01_family": "Gemini_Generated_Image_0820e4cb577f5362 (3).jpeg",
+    "02_window": "Gemini_Generated_Image_0820e4cb577f5362 (2).jpeg",
+    "03_new_sparrow": "Gemini_Generated_Image_0820e4cb577f5362 (1).jpeg",
+    "04_queen_sick": "Gemini_Generated_Image_0820e4cb577f5362.jpeg",
+    "05_ball_mirror": "Gemini_Generated_Image_9a0facfe23cf3608 (5).jpeg",
+    "06_false_story": "Gemini_Generated_Image_9a0facfe23cf3608 (4).jpeg",
+    "07_forest": "Gemini_Generated_Image_9a0facfe23cf3608 (3).jpeg",
+    "08_cold_night": "Gemini_Generated_Image_9a0facfe23cf3608 (2).jpeg",
+    "09_elephant": "Gemini_Generated_Image_9a0facfe23cf3608 (1).jpeg",
+    "10_snake": "Gemini_Generated_Image_9a0facfe23cf3608.jpeg",
+    "11_merchant": "Gemini_Generated_Image_1b86f8ca14569286 (3).jpeg",
+    "12_song": "Gemini_Generated_Image_1b86f8ca14569286 (2).jpeg",
+    "13_river": "Gemini_Generated_Image_1b86f8ca14569286 (1).jpeg",
+    "14_fishermen": "Gemini_Generated_Image_1b86f8ca14569286.jpeg",
 }
 
 
@@ -55,7 +59,7 @@ h2 {
   border-bottom: 2px solid #ecd9b6; break-after: avoid;
 }
 p { font-size: 13.5pt; line-height: 1.85; margin: 0 0 3.5mm; text-align: justify; }
-figure { margin: 4mm auto 5mm; width: 60%; break-inside: avoid; text-align: center; }
+figure { margin: 4mm auto 5mm; width: 95%; break-inside: avoid; text-align: center; }
 figure img { width: 100%; display: block; border-radius: 4mm; box-shadow: 0 1.5mm 4mm #0002; }
 figcaption { font-size: 11pt; color: #7a6a58; margin-top: 2mm; font-style: italic; }
 .end { text-align: center; margin-top: 12mm; break-inside: avoid; }
