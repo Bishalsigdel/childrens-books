@@ -48,7 +48,8 @@ def rad(id_, inner, outer, op=1):
 # ---------------------------------------------------------------- people
 def person(x, y, k=1.0, shirt="#888", pants=None, skin=SKIN, hair=HAIR,
            crown=False, dress=False, longhair=False, beard=None, turban=None,
-           arms="down", d=1, mood="happy", messy=False, apron=None):
+           arms="down", d=1, mood="happy", messy=False, apron=None, hands=None):
+    """hands: optional ((lx, ly), (rx, ry)) hand positions, overriding the arms pose."""
     p = []
     pants = pants or shirt
     hx, hy, hr = x, y - 76 * k, 13 * k
@@ -97,7 +98,7 @@ def person(x, y, k=1.0, shirt="#888", pants=None, skin=SKIN, hair=HAIR,
         "point": ((x - d * 16 * k, y - 34 * k), (x + d * 34 * k, y - 66 * k)),
         "hold": ((x - 6 * k, y - 44 * k), (x + 6 * k, y - 44 * k)),
     }
-    lh, rh = poses[arms]
+    lh, rh = hands if hands else poses[arms]
     for s, e in ((L0, lh), (R0, rh)):
         mx, my = (s[0] + e[0]) / 2 + (e[1] - s[1]) * 0.12, (s[1] + e[1]) / 2 - (e[0] - s[0]) * 0.12
         p.append(f'<path d="M{f(s[0])},{f(s[1])} Q{f(mx)},{f(my)} {f(e[0])},{f(e[1])}" stroke="{shirt}" '
