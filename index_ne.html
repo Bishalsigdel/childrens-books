@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8" />
+  <title>साना पाइला, ठूलो संसार</title>
+  <style>
+    @page {
+      size: letter portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", "Mukta", sans-serif;
+      background: #f5efe6;
+      color: #3d352e;
+    }
+
+    .page {
+      width: 8.5in;
+      height: 11in;
+      padding: 0.7in 0.75in;
+      margin: 0 auto;
+      background: #fffaf2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      page-break-after: always;
+      position: relative;
+      border: 1px solid #e8dccb;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    .page-number {
+      font-size: 14pt;
+      color: #9e8f7e;
+      letter-spacing: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: #f3e2c7;
+      color: #6b533b;
+      font-size: 13pt;
+      font-weight: bold;
+      letter-spacing: 0;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 36pt;
+      margin: 12px 0 8px;
+      color: #c86b4a;
+      line-height: 1.15;
+    }
+
+    h2 {
+      font-size: 28pt;
+      margin: 6px 0 0;
+      color: #4a6b82;
+    }
+
+    .subtitle {
+      font-size: 18pt;
+      color: #6e6257;
+      margin-bottom: 18px;
+    }
+
+    .art-frame {
+      width: 100%;
+      max-width: 6.2in;
+      height: 6.2in;
+      border-radius: 24px;
+      background: #f4ece0;
+      border: 4px dashed #dfd0bc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin: 16px 0;
+    }
+
+    .art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .story {
+      font-size: 22pt;
+      line-height: 1.6;
+      color: #3d352e;
+      max-width: 6.4in;
+      margin: 10px 0 8px;
+    }
+
+    .prompt {
+      font-size: 15pt;
+      color: #5b7553;
+      background: #edf4e9;
+      padding: 10px 20px;
+      border-radius: 16px;
+      max-width: 6.2in;
+      margin-top: 6px;
+    }
+
+    .cover {
+      background: linear-gradient(180deg, #fff6e8 0%, #fdebd2 100%);
+      justify-content: center;
+      gap: 18px;
+    }
+
+    @media print {
+      body {
+        background: #fffaf2;
+      }
+
+      .page {
+        margin: 0;
+        border: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- आवरण -->
+  <section class="page cover">
+    <div class="badge">जिज्ञासु दुई वर्षका बालबालिकाका लागि</div>
+    <h1>साना पाइला,<br>ठूलो संसार</h1>
+    <div class="subtitle">दिनचर्या, रङ, प्रकृति र दयालुपनाको एउटा कोमल कथा</div>
+    <div class="art-frame">
+      <img src="cover_red_ball.svg" alt="चम्किलो रातो बल समातेको सानो बालक" />
+    </div>
+    <div class="prompt">सँगै पढौँ, चित्रमा औँल्याऔँ, र हरेक सानो क्रिया गरेर हेरौँ!</div>
+  </section>
+
+  <!-- पृष्ठ १ -->
+  <section class="page">
+    <div>
+      <div class="badge">दिनचर्या र भावना</div>
+      <h2>१. बिहानको घाम</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page1_morning_sun.svg" alt="बिहानको घामतिर दुवै हात उठाएको सानो बालक" />
+    </div>
+    <div>
+      <p class="story">माथि तन्कौँ! शुभ प्रभात, चम्किलो घाम। नयाँ दिन सुरु भयो।</p>
+      <p class="prompt">गरेर हेरौँ: हात आकाशतिर उठाऊ र भन "शुभ प्रभात!"</p>
+    </div>
+    <div class="page-number">पृष्ठ १</div>
+  </section>
+
+  <!-- पृष्ठ २ -->
+  <section class="page">
+    <div>
+      <div class="badge">रङ र गिनती</div>
+      <h2>२. बेरी गनौँ</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page2_berries_ne.svg" alt="रातो स्ट्रबेरी र निला ब्लुबेरी औँल्याउँदै गरेको सानो बालक" />
+    </div>
+    <div>
+      <p class="story">एउटा रातो बेरी, दुईवटा निलो बेरी। औँल्याएर मसँगै गनौँ!</p>
+      <p class="prompt">गरेर हेरौँ: रातो स्ट्रबेरी र निलो ब्लुबेरी औँल्याउन सक्छौ?</p>
+    </div>
+    <div class="page-number">पृष्ठ २</div>
+  </section>
+
+  <!-- पृष्ठ ३ -->
+  <section class="page">
+    <div>
+      <div class="badge">मौसम र प्रकृति</div>
+      <h2>३. रेन बुट</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page3_puddle.svg" alt="निलो रेनकोट र रातो बुट लगाएको बालक, नजिकै पुतली र घोँगा" />
+    </div>
+    <div>
+      <p class="story">पानीको खाडलमा छपछप खेलौँ, अनि घोँगालाई जोगाएर हिँडौँ। प्रकृतिलाई कोमल हातले छोऔँ।</p>
+      <p class="prompt">गरेर हेरौँ: पुतली र सानो घोँगा देख्न सक्छौ?</p>
+    </div>
+    <div class="page-number">पृष्ठ ३</div>
+  </section>
+
+  <!-- पृष्ठ ४ -->
+  <section class="page">
+    <div>
+      <div class="badge">रङ र आकार</div>
+      <h2>४. ब्लक छुट्याऔँ</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page4_blocks.svg" alt="रातो, पहेँलो र निलो काठका ब्लक छुट्याउँदै गरेको बालक" />
+    </div>
+    <div>
+      <p class="story">रातो रातोसँग, पहेँलो पहेँलोसँग, निलो निलोसँग। हरेक चीजको आफ्नै ठाउँ हुन्छ।</p>
+      <p class="prompt">गरेर हेरौँ: पहेँलो ब्लक कुन टोकरीमा जान्छ?</p>
+    </div>
+    <div class="page-number">पृष्ठ ४</div>
+  </section>
+
+  <!-- पृष्ठ ५ -->
+  <section class="page">
+    <div>
+      <div class="badge">आकार</div>
+      <h2>५. ठूलो, सानो, अग्लो</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page5_sizes_ne.svg" alt="अग्लो रूख र सानो झाडीबीच उभिएको बालक, लामो छायाँसहित" />
+    </div>
+    <div>
+      <p class="story">रूख अग्लो छ, झाडी सानो छ, र मेरो छायाँ लामो छ।</p>
+      <p class="prompt">गरेर हेरौँ: रूखजस्तै अग्लो बन, अनि बियाँजस्तै सानो बन!</p>
+    </div>
+    <div class="page-number">पृष्ठ ५</div>
+  </section>
+
+  <!-- पृष्ठ ६ -->
+  <section class="page">
+    <div>
+      <div class="badge">सुनाइ</div>
+      <h2>६. जनावरका आवाज</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page6_animals_ne.svg" alt="गाई, चरा र बिरालोको आवाज ध्यान दिएर सुन्दै गरेको बालक" />
+    </div>
+    <div>
+      <p class="story">गाई भन्छ हम्मा, चरा भन्छ चिर्प चिर्प, बिरालो भन्छ म्याउँ।</p>
+      <p class="prompt">गरेर हेरौँ: बिरालोले कस्तो आवाज निकाल्छ? गाईले चाहिँ?</p>
+    </div>
+    <div class="page-number">पृष्ठ ६</div>
+  </section>
+
+  <!-- पृष्ठ ७ -->
+  <section class="page">
+    <div>
+      <div class="badge">दयालुपन</div>
+      <h2>७. खाजा बाँडौँ</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page7_sharing.svg" alt="पिकनिक कम्बलमा भालुको खेलौनासँग कुकी बाँडिरहेको बालक" />
+    </div>
+    <div>
+      <p class="story">आधा मेरो र आधा तिम्रो। बाँडेर खाँदा खाजा झनै मीठो हुन्छ।</p>
+      <p class="prompt">गरेर हेरौँ: आफ्नो मन परेको खेलौनालाई एक गास मीठो खाजा खुवाएको नाटक गर।</p>
+    </div>
+    <div class="page-number">पृष्ठ ७</div>
+  </section>
+
+  <!-- पृष्ठ ८ -->
+  <section class="page">
+    <div>
+      <div class="badge">सरसफाइ</div>
+      <h2>८. हात धुऔँ</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page8_washing.svg" alt="सिङ्कमा साबुनको फिज लगाएर हात धुँदै गरेको बालक" />
+    </div>
+    <div>
+      <p class="story">रगड, रगड, पानीले पखाल। सफा हात खाना खान तयार भयो।</p>
+      <p class="prompt">गरेर हेरौँ: दुई हात जोडेर रगड — रगड, रगड, रगड!</p>
+    </div>
+    <div class="page-number">पृष्ठ ८</div>
+  </section>
+
+  <!-- पृष्ठ ९ -->
+  <section class="page">
+    <div>
+      <div class="badge">जिम्मेवारी</div>
+      <h2>९. सफा कुना</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page9_tidy.svg" alt="किताबको र्‍याक र जुत्ताको लहरनजिक खेलौना राख्दै गरेको बालक" />
+    </div>
+    <div>
+      <p class="story">किताब र्‍याकमा, जुत्ता लहरमा। अब खेल्नलाई ठाउँ भयो।</p>
+      <p class="prompt">गरेर हेरौँ: एउटा खेलौना यसको ठाउँमा राख्न मद्दत गर्न सक्छौ?</p>
+    </div>
+    <div class="page-number">पृष्ठ ९</div>
+  </section>
+
+  <!-- पृष्ठ १० -->
+  <section class="page">
+    <div>
+      <div class="badge">शान्ति र निद्रा</div>
+      <h2>१०. जून्याली अँगालो</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page10_moonlight.svg" alt="जून र ताराको मुनि भालुको खेलौनालाई अँगालो हालेर सुतिरहेको बालक" />
+    </div>
+    <div>
+      <p class="story">एउटा ठूलो अँगालो, दुई निद्राएका आँखा। शुभ रात्रि, सानो अन्वेषक।</p>
+      <p class="prompt">गरेर हेरौँ: न्यानो ठूलो अँगालो हाल र फुसफुसाऊ "शुभ रात्रि, तारा हो।"</p>
+    </div>
+    <div class="page-number">पृष्ठ १०</div>
+  </section>
+
+</body>
+</html>

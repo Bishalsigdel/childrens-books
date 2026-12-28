@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Little Steps, Big World</title>
+  <style>
+    @page {
+      size: letter portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Comic Sans MS", "Trebuchet MS", "Rounded Mplus 1c", sans-serif;
+      background: #f5efe6;
+      color: #3d352e;
+    }
+
+    .page {
+      width: 8.5in;
+      height: 11in;
+      padding: 0.7in 0.75in;
+      margin: 0 auto;
+      background: #fffaf2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      page-break-after: always;
+      position: relative;
+      border: 1px solid #e8dccb;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    .page-number {
+      font-size: 14pt;
+      color: #9e8f7e;
+      letter-spacing: 1px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: #f3e2c7;
+      color: #6b533b;
+      font-size: 13pt;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 38pt;
+      margin: 12px 0 8px;
+      color: #c86b4a;
+      line-height: 1.15;
+    }
+
+    h2 {
+      font-size: 28pt;
+      margin: 6px 0 0;
+      color: #4a6b82;
+    }
+
+    .subtitle {
+      font-size: 18pt;
+      color: #6e6257;
+      margin-bottom: 18px;
+    }
+
+    .art-frame {
+      width: 100%;
+      max-width: 6.2in;
+      height: 6.2in;
+      border-radius: 24px;
+      background: #f4ece0;
+      border: 4px dashed #dfd0bc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin: 16px 0;
+    }
+
+    .art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .story {
+      font-size: 22pt;
+      line-height: 1.4;
+      color: #3d352e;
+      max-width: 6.4in;
+      margin: 10px 0 8px;
+    }
+
+    .prompt {
+      font-size: 15pt;
+      color: #5b7553;
+      background: #edf4e9;
+      padding: 10px 20px;
+      border-radius: 16px;
+      max-width: 6.2in;
+      margin-top: 6px;
+    }
+
+    .cover {
+      background: linear-gradient(180deg, #fff6e8 0%, #fdebd2 100%);
+      justify-content: center;
+      gap: 18px;
+    }
+
+    @media print {
+      body {
+        background: #fffaf2;
+      }
+
+      .page {
+        margin: 0;
+        border: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- COVER -->
+  <section class="page cover">
+    <div class="badge">For Curious Two-Year-Olds</div>
+    <h1>Little Steps,<br>Big World</h1>
+    <div class="subtitle">A gentle story of routines, colors, nature & kindness</div>
+    <div class="art-frame">
+      <img src="pictures/Gemini_Generated_Image_3f560462c937052e.jpeg" style="object-position: center 22%;" alt="Toddler holding a bright red ball" />
+    </div>
+    <div class="prompt">Read together, point to the pictures, and try every little action!</div>
+  </section>
+
+  <!-- PAGE 1 -->
+  <section class="page">
+    <div>
+      <div class="badge">Routines & Feelings</div>
+      <h2>1. Morning Sun</h2>
+    </div>
+    <div class="art-frame">
+      <img src="pictures/Gemini_Generated_Image_3f560462c937052e%20%281%29.jpeg" style="object-position: center 100%;" alt="Toddler stretching arms toward the morning sun" />
+    </div>
+    <div>
+      <p class="story">Stretch up high! Good morning, bright sun. A new day begins.</p>
+      <p class="prompt">Try it: Reach your arms way up to the sky and say "Good morning!"</p>
+    </div>
+    <div class="page-number">Page 1</div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section class="page">
+    <div>
+      <div class="badge">Colors & Counting</div>
+      <h2>2. Berry Counting</h2>
+    </div>
+    <div class="art-frame">
+      <img src="pictures/Gemini_Generated_Image_3f560462c937052e%20%282%29.jpeg" style="object-position: center 40%;" alt="Toddler pointing at red strawberries and blueberries" />
+    </div>
+    <div>
+      <p class="story">One red berry, two blue berries. Point and count with me!</p>
+      <p class="prompt">Try it: Can you point to a red strawberry and a blue blueberry?</p>
+    </div>
+    <div class="page-number">Page 2</div>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="page">
+    <div>
+      <div class="badge">Weather & Nature</div>
+      <h2>3. Rain Boots</h2>
+    </div>
+    <div class="art-frame">
+      <img src="pictures/Gemini_Generated_Image_3f560462c937052e%20%283%29.jpeg" style="object-position: center 50%;" alt="Toddler in blue raincoat and red boots stepping near a butterfly" />
+    </div>
+    <div>
+      <p class="story">Splash in the puddle, then step around the snail. Gentle hands for nature.</p>
+      <p class="prompt">Try it: Can you spot the butterfly and the little snail?</p>
+    </div>
+    <div class="page-number">Page 3</div>
+  </section>
+
+  <!-- PAGE 4 -->
+  <section class="page">
+    <div>
+      <div class="badge">Colors & Shapes</div>
+      <h2>4. Block Sorting</h2>
+    </div>
+    <div class="art-frame">
+      <img src="pictures/Gemini_Generated_Image_f377aa4599c7fae5.jpeg" style="object-position: center 72%;" alt="Toddler sorting red, yellow, and blue wooden blocks" />
+    </div>
+    <div>
+      <p class="story">Red goes with red, yellow with yellow, blue with blue. Everything has a home.</p>
+      <p class="prompt">Try it: Which basket gets the yellow block?</p>
+    </div>
+    <div class="page-number">Page 4</div>
+  </section>
+
+  <!-- PAGE 5 -->
+  <section class="page">
+    <div>
+      <div class="badge">Sizes</div>
+      <h2>5. Big, Small, Tall</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page5_sizes.svg" alt="Toddler between a tall tree and a small bush, casting a long shadow" />
+    </div>
+    <div>
+      <p class="story">The tree is tall, the bush is small, and my shadow is long.</p>
+      <p class="prompt">Try it: Make yourself tall like a tree, then small like a seed!</p>
+    </div>
+    <div class="page-number">Page 5</div>
+  </section>
+
+  <!-- PAGE 6 -->
+  <section class="page">
+    <div>
+      <div class="badge">Listening</div>
+      <h2>6. Animal Sounds</h2>
+    </div>
+    <div class="art-frame">
+      <img src="pictures/Gemini_Generated_Image_f377aa4599c7fae5%20%281%29.jpeg" style="object-position: center 50%;" alt="A cow, a bird, and a cat saying Moo, Peep, and Purr while a toddler listens" />
+    </div>
+    <div>
+      <p class="story">Moo goes the cow, peep goes the bird, purr goes the cat.</p>
+      <p class="prompt">Try it: What sound does a cat make? What about a cow?</p>
+    </div>
+    <div class="page-number">Page 6</div>
+  </section>
+
+  <!-- PAGE 7 -->
+  <section class="page">
+    <div>
+      <div class="badge">Kindness</div>
+      <h2>7. Sharing a Snack</h2>
+    </div>
+    <div class="art-frame">
+      <img src="pictures/Gemini_Generated_Image_f377aa4599c7fae5%20%282%29.jpeg" style="object-position: center 55%;" alt="Toddler sharing half a cookie with a teddy bear on a picnic blanket" />
+    </div>
+    <div>
+      <p class="story">Half for me and half for you. Sharing makes our snack sweet.</p>
+      <p class="prompt">Try it: Pretend to give a yummy bite to your favorite toy.</p>
+    </div>
+    <div class="page-number">Page 7</div>
+  </section>
+
+  <!-- PAGE 8 -->
+  <section class="page">
+    <div>
+      <div class="badge">Self-Care</div>
+      <h2>8. Washing Up</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page8_washing.svg" alt="Toddler scrubbing soapy hands at the sink" />
+    </div>
+    <div>
+      <p class="story">Scrub, scrub, rinse away. Clean hands are ready for dinner.</p>
+      <p class="prompt">Try it: Rub your hands together—scrub, scrub, scrub!</p>
+    </div>
+    <div class="page-number">Page 8</div>
+  </section>
+
+  <!-- PAGE 9 -->
+  <section class="page">
+    <div>
+      <div class="badge">Responsibility</div>
+      <h2>9. Tidy Corner</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page9_tidy.svg" alt="Toddler putting a toy duck away next to a neat bookshelf and a row of shoes" />
+    </div>
+    <div>
+      <p class="story">Books on the shelf, shoes in a row. Now we have room to play.</p>
+      <p class="prompt">Try it: Can you help put one toy back where it belongs?</p>
+    </div>
+    <div class="page-number">Page 9</div>
+  </section>
+
+  <!-- PAGE 10 -->
+  <section class="page">
+    <div>
+      <div class="badge">Calm & Sleep</div>
+      <h2>10. Moonlight Hug</h2>
+    </div>
+    <div class="art-frame">
+      <img src="page10_moonlight.svg" alt="Sleepy toddler hugging a teddy bear in bed under the moon and stars" />
+    </div>
+    <div>
+      <p class="story">One big hug, two sleepy eyes. Goodnight, little explorer.</p>
+      <p class="prompt">Try it: Give a big, warm hug and whisper "Goodnight, stars."</p>
+    </div>
+    <div class="page-number">Page 10</div>
+  </section>
+
+</body>
+</html>

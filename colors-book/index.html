@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Colors All Around</title>
+  <style>
+    @page {
+      size: letter portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Comic Sans MS", "Trebuchet MS", "Rounded Mplus 1c", sans-serif;
+      background: #f5efe6;
+      color: #3d352e;
+    }
+
+    .page {
+      width: 8.5in;
+      height: 11in;
+      padding: 0.7in 0.75in;
+      margin: 0 auto;
+      background: #fffaf2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      page-break-after: always;
+      position: relative;
+      border: 1px solid #e8dccb;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    .page-number {
+      font-size: 14pt;
+      color: #9e8f7e;
+      letter-spacing: 1px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: #f3e2c7;
+      color: #6b533b;
+      font-size: 13pt;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 38pt;
+      margin: 12px 0 8px;
+      color: #c86b4a;
+      line-height: 1.15;
+    }
+
+    h2 {
+      font-size: 28pt;
+      margin: 6px 0 0;
+      color: #3d352e;
+    }
+
+    .subtitle {
+      font-size: 18pt;
+      color: #6e6257;
+      margin-bottom: 18px;
+    }
+
+    .art-frame {
+      width: 100%;
+      max-width: 6.2in;
+      height: 6.2in;
+      border-radius: 24px;
+      background: #f4ece0;
+      border: 4px dashed #dfd0bc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin: 16px 0;
+    }
+
+    .art-frame.poster {
+      width: 4.65in;
+      max-width: 100%;
+      aspect-ratio: 3 / 4;
+      height: auto;
+      margin: 16px auto;
+    }
+
+    .art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .story {
+      font-size: 22pt;
+      line-height: 1.4;
+      color: #3d352e;
+      max-width: 6.4in;
+      margin: 10px 0 8px;
+    }
+
+    .prompt {
+      font-size: 15pt;
+      color: #5b7553;
+      background: #edf4e9;
+      padding: 10px 20px;
+      border-radius: 16px;
+      max-width: 6.2in;
+      margin-top: 6px;
+    }
+
+    .cover {
+      background: linear-gradient(180deg, #fff6e8 0%, #fdebd2 100%);
+      justify-content: center;
+      gap: 18px;
+    }
+
+    @media print {
+      body {
+        background: #fffaf2;
+      }
+
+      .page {
+        margin: 0;
+        border: none;
+      }
+    }
+  
+    .swatch {
+      display: inline-block;
+      width: 0.75em;
+      height: 0.75em;
+      border-radius: 50%;
+      margin-right: 12px;
+      vertical-align: -0.05em;
+      border: 4px solid rgba(61, 53, 46, 0.18);
+    }
+</style>
+</head>
+<body>
+
+  <section class="page cover">
+    <div class="badge">For Curious Two-Year-Olds</div>
+    <h1>Colors<br>All Around</h1>
+    <div class="subtitle">One color on every page, for little explorers</div>
+    <div class="art-frame">
+      <img src="cover.svg" alt="Arvid with a rainbow and colorful balloons" />
+    </div>
+    <div class="prompt">Read together, point to each color, and say its name!</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #f9cace;">Color 1</div>
+      <h2><span class="swatch" style="background: #e8404f;"></span>Red</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/apple_red.jpeg" alt="Arvid holding a red apple, with a red ball, a strawberry and a ladybug" />
+    </div>
+    <div>
+      <p class="story">Red, red, red! A red apple, a red ball, and a tiny red ladybug.</p>
+      <p class="prompt">Try it: Point to the red things and shout "Red!"</p>
+    </div>
+    <div class="page-number">Page 1</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #ffe3c4;">Color 2</div>
+      <h2><span class="swatch" style="background: #ff9a2e;"></span>Orange</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89.jpeg" alt="Arvid holding an orange, with a pumpkin, a carrot and an orange butterfly" />
+    </div>
+    <div>
+      <p class="story">Orange, orange, orange! A round orange, a crunchy carrot, and a big pumpkin.</p>
+      <p class="prompt">Try it: Pretend to peel an orange. Yum!</p>
+    </div>
+    <div class="page-number">Page 2</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #fff2c9;">Color 3</div>
+      <h2><span class="swatch" style="background: #ffd23f;"></span>Yellow</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/yellow_banana.jpeg" alt="Arvid holding a yellow duck, with the sun, a banana and sunflowers" />
+    </div>
+    <div>
+      <p class="story">Yellow, yellow, yellow! A bright sun, a sweet banana, and a fluffy duck.</p>
+      <p class="prompt">Try it: Say "Quack!" like the little yellow duck.</p>
+    </div>
+    <div class="page-number">Page 3</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #d0ebcb;">Color 4</div>
+      <h2><span class="swatch" style="background: #58b947;"></span>Green</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/green_frog.jpeg" alt="Arvid holding a big green leaf, with a frog, a tree and a green apple" />
+    </div>
+    <div>
+      <p class="story">Green, green, green! A green frog, a green leaf, and a tall green tree.</p>
+      <p class="prompt">Try it: Hop like a frog. Ribbit, ribbit!</p>
+    </div>
+    <div class="page-number">Page 4</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #cce0f4;">Color 5</div>
+      <h2><span class="swatch" style="background: #4a92d6;"></span>Blue</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/blue-fish.jpeg" alt="Arvid holding a blue balloon, with a blue bird and blueberries" />
+    </div>
+    <div>
+      <p class="story">Blue, blue, blue! A blue bird, juicy blueberries, and a floating balloon.</p>
+      <p class="prompt">Try it: Flap your arms like a blue bird. Tweet, tweet!</p>
+    </div>
+    <div class="page-number">Page 5</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #e6d6f4;">Color 6</div>
+      <h2><span class="swatch" style="background: #a56bd8;"></span>Purple</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89%20%281%29.jpeg" alt="Arvid holding purple grapes, with purple flowers and a butterfly" />
+    </div>
+    <div>
+      <p class="story">Purple, purple, purple! Sweet grapes, a pretty flower, and a purple butterfly.</p>
+      <p class="prompt">Try it: Pretend to pick grapes from the vine.</p>
+    </div>
+    <div class="page-number">Page 6</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #ffe0ed;">Color 7</div>
+      <h2><span class="swatch" style="background: #ff8fbd;"></span>Pink</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89%20%282%29.jpeg" alt="Arvid holding a pink cupcake, with a pig, pink flowers and a balloon" />
+    </div>
+    <div>
+      <p class="story">Pink, pink, pink! A little pig, a yummy cupcake, and a pink flower.</p>
+      <p class="prompt">Try it: Wiggle your nose and say "Oink, oink!"</p>
+    </div>
+    <div class="page-number">Page 7</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #ded1c6;">Color 8</div>
+      <h2><span class="swatch" style="background: #8a5a35;"></span>Brown</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89%20%283%29.jpeg" alt="Arvid hugging a brown teddy bear, with a cookie, a tree stump and acorns" />
+    </div>
+    <div>
+      <p class="story">Brown, brown, brown! A cuddly teddy, a crunchy cookie, and a tiny acorn.</p>
+      <p class="prompt">Try it: Give a big hug to something soft and brown.</p>
+    </div>
+    <div class="page-number">Page 8</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #f3e2c7;">Color 9</div>
+      <h2><span class="swatch" style="background: #25252d;"></span>Black</h2>
+    </div>
+    <div class="art-frame">
+      <img src="09_black.svg" alt="Arvid looking at a black cat, with a black umbrella and black boots" />
+    </div>
+    <div>
+      <p class="story">Black, black, black! A black cat, a black umbrella, and shiny black boots.</p>
+      <p class="prompt">Try it: Tiptoe like a black cat. Shh... meow!</p>
+    </div>
+    <div class="page-number">Page 9</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #f3e2c7;">Color 10</div>
+      <h2><span class="swatch" style="background: #ffffff;"></span>White</h2>
+    </div>
+    <div class="art-frame">
+      <img src="10_white.svg" alt="Arvid holding a glass of milk, with a snowman in the snow" />
+    </div>
+    <div>
+      <p class="story">White, white, white! A snowman, a fluffy cloud, and a glass of milk.</p>
+      <p class="prompt">Try it: Rub your hands together and pretend to roll a snowball.</p>
+    </div>
+    <div class="page-number">Page 10</div>
+  </section>
+
+</body>
+</html>

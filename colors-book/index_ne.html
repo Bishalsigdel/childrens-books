@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8" />
+  <title>रङैरङको संसार</title>
+  <style>
+    @page {
+      size: letter portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", "Mukta", sans-serif;
+      background: #f5efe6;
+      color: #3d352e;
+    }
+
+    .page {
+      width: 8.5in;
+      height: 11in;
+      padding: 0.7in 0.75in;
+      margin: 0 auto;
+      background: #fffaf2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      page-break-after: always;
+      position: relative;
+      border: 1px solid #e8dccb;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    .page-number {
+      font-size: 14pt;
+      color: #9e8f7e;
+      letter-spacing: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: #f3e2c7;
+      color: #6b533b;
+      font-size: 13pt;
+      font-weight: bold;
+      letter-spacing: 0;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 36pt;
+      margin: 12px 0 8px;
+      color: #c86b4a;
+      line-height: 1.15;
+    }
+
+    h2 {
+      font-size: 28pt;
+      margin: 6px 0 0;
+      color: #3d352e;
+    }
+
+    .subtitle {
+      font-size: 18pt;
+      color: #6e6257;
+      margin-bottom: 18px;
+    }
+
+    .art-frame {
+      width: 100%;
+      max-width: 6.2in;
+      height: 6.2in;
+      border-radius: 24px;
+      background: #f4ece0;
+      border: 4px dashed #dfd0bc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin: 16px 0;
+    }
+
+    .art-frame.poster {
+      width: 4.65in;
+      max-width: 100%;
+      aspect-ratio: 3 / 4;
+      height: auto;
+      margin: 16px auto;
+    }
+
+    .art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .story {
+      font-size: 22pt;
+      line-height: 1.6;
+      color: #3d352e;
+      max-width: 6.4in;
+      margin: 10px 0 8px;
+    }
+
+    .prompt {
+      font-size: 15pt;
+      color: #5b7553;
+      background: #edf4e9;
+      padding: 10px 20px;
+      border-radius: 16px;
+      max-width: 6.2in;
+      margin-top: 6px;
+    }
+
+    .cover {
+      background: linear-gradient(180deg, #fff6e8 0%, #fdebd2 100%);
+      justify-content: center;
+      gap: 18px;
+    }
+
+    @media print {
+      body {
+        background: #fffaf2;
+      }
+
+      .page {
+        margin: 0;
+        border: none;
+      }
+    }
+  
+    .swatch {
+      display: inline-block;
+      width: 0.75em;
+      height: 0.75em;
+      border-radius: 50%;
+      margin-right: 12px;
+      vertical-align: -0.05em;
+      border: 4px solid rgba(61, 53, 46, 0.18);
+    }
+</style>
+</head>
+<body>
+
+  <section class="page cover">
+    <div class="badge">जिज्ञासु दुई वर्षका बालबालिकाका लागि</div>
+    <h1>रङैरङको<br>संसार</h1>
+    <div class="subtitle">एउटा पृष्ठमा एउटा रङ: साना बालबालिकाका लागि कथा</div>
+    <div class="art-frame">
+      <img src="cover.svg" alt="इन्द्रेणी र रङ्गीन बेलुनसँग बालक" />
+    </div>
+    <div class="prompt">सँगै पढौँ, रङ औँल्याऔँ र नाम भनौँ!</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #f9cace;">रङ १</div>
+      <h2><span class="swatch" style="background: #e8404f;"></span>रातो</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/apple_red.jpeg" alt="रातो स्याउ समातेको बालक, नजिकै रातो बल, स्ट्रबेरी र सानो किरा" />
+    </div>
+    <div>
+      <p class="story">रातो, रातो, रातो! रातो स्याउ, रातो बल, र सानो रातो किरा।</p>
+      <p class="prompt">गरेर हेरौँ: चित्रमा रातो चीजहरू औँल्याऔँ र "रातो!" भनौँ।</p>
+    </div>
+    <div class="page-number">पृष्ठ १</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #ffe3c4;">रङ २</div>
+      <h2><span class="swatch" style="background: #ff9a2e;"></span>सुन्तला रङ</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89.jpeg" alt="सुन्तला समातेको बालक, नजिकै फर्सी, गाजर र सुन्तला रङको पुतली" />
+    </div>
+    <div>
+      <p class="story">सुन्तला रङ, सुन्तला रङ! गोलो सुन्तला, कुरकुरे गाजर, र ठूलो फर्सी।</p>
+      <p class="prompt">गरेर हेरौँ: सुन्तला छोलेको नाटक गर। मीठो!</p>
+    </div>
+    <div class="page-number">पृष्ठ २</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #fff2c9;">रङ ३</div>
+      <h2><span class="swatch" style="background: #ffd23f;"></span>पहेँलो</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/yellow_banana.jpeg" alt="पहेँलो हाँस समातेको बालक, घाम, केरा र सूर्यमुखी फूल" />
+    </div>
+    <div>
+      <p class="story">पहेँलो, पहेँलो, पहेँलो! चम्किलो घाम, मीठो केरा, र फुरफुरे हाँस।</p>
+      <p class="prompt">गरेर हेरौँ: सानो पहेँलो हाँसजस्तै "क्वाक!" भन।</p>
+    </div>
+    <div class="page-number">पृष्ठ ३</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #d0ebcb;">रङ ४</div>
+      <h2><span class="swatch" style="background: #58b947;"></span>हरियो</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/green_frog.jpeg" alt="ठूलो हरियो पात समातेको बालक, भ्यागुतो, रूख र हरियो स्याउ" />
+    </div>
+    <div>
+      <p class="story">हरियो, हरियो, हरियो! हरियो भ्यागुतो, हरियो पात, र अग्लो हरियो रूख।</p>
+      <p class="prompt">गरेर हेरौँ: भ्यागुतोजस्तै उफ्र। टर्र, टर्र!</p>
+    </div>
+    <div class="page-number">पृष्ठ ४</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #cce0f4;">रङ ५</div>
+      <h2><span class="swatch" style="background: #4a92d6;"></span>निलो</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/blue-fish.jpeg" alt="निलो बेलुन समातेको बालक, निलो चरा र ब्लुबेरी" />
+    </div>
+    <div>
+      <p class="story">निलो, निलो, निलो! निलो चरा, रसिला ब्लुबेरी, र उड्ने निलो बेलुन।</p>
+      <p class="prompt">गरेर हेरौँ: निलो चरासरी हात फडफडाऊ। चिर्प, चिर्प!</p>
+    </div>
+    <div class="page-number">पृष्ठ ५</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #e6d6f4;">रङ ६</div>
+      <h2><span class="swatch" style="background: #a56bd8;"></span>बैजनी</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89%20%281%29.jpeg" alt="बैजनी अङ्गुर समातेको बालक, बैजनी फूल र पुतली" />
+    </div>
+    <div>
+      <p class="story">बैजनी, बैजनी, बैजनी! मीठो अङ्गुर, सुन्दर फूल, र बैजनी पुतली।</p>
+      <p class="prompt">गरेर हेरौँ: लहराबाट अङ्गुर टिपेको नाटक गर।</p>
+    </div>
+    <div class="page-number">पृष्ठ ६</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #ffe0ed;">रङ ७</div>
+      <h2><span class="swatch" style="background: #ff8fbd;"></span>गुलाबी</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89%20%282%29.jpeg" alt="गुलाबी कपकेक समातेको बालक, सुँगुर, गुलाबी फूल र बेलुन" />
+    </div>
+    <div>
+      <p class="story">गुलाबी, गुलाबी, गुलाबी! सानो सुँगुर, मीठो कपकेक, र गुलाबी फूल।</p>
+      <p class="prompt">गरेर हेरौँ: नाक हल्लाऊ र "घुर्र, घुर्र!" भन।</p>
+    </div>
+    <div class="page-number">पृष्ठ ७</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #ded1c6;">रङ ८</div>
+      <h2><span class="swatch" style="background: #8a5a35;"></span>खैरो</h2>
+    </div>
+    <div class="art-frame poster">
+      <img src="../pictures/Gemini_Generated_Image_8d81b87375ba9b89%20%283%29.jpeg" alt="खैरो भालुको खेलौना अँगालो हालेको बालक, कुकी, ठूटो र बाँजका फल" />
+    </div>
+    <div>
+      <p class="story">खैरो, खैरो, खैरो! मुलायम भालु, कुरकुरे कुकी, र सानो बाँजको फल।</p>
+      <p class="prompt">गरेर हेरौँ: नरम खैरो चीजलाई ठूलो अँगालो हाल।</p>
+    </div>
+    <div class="page-number">पृष्ठ ८</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #f3e2c7;">रङ ९</div>
+      <h2><span class="swatch" style="background: #25252d;"></span>कालो</h2>
+    </div>
+    <div class="art-frame">
+      <img src="09_black.svg" alt="कालो बिरालोतिर हेरिरहेको बालक, कालो छाता र कालो जुत्ता" />
+    </div>
+    <div>
+      <p class="story">कालो, कालो, कालो! कालो बिरालो, कालो छाता, र चम्किला कालो जुत्ता।</p>
+      <p class="prompt">गरेर हेरौँ: बिरालोजस्तै पन्जामा हिँड। श्श... म्याउँ!</p>
+    </div>
+    <div class="page-number">पृष्ठ ९</div>
+  </section>
+
+  <section class="page">
+    <div>
+      <div class="badge" style="background: #f3e2c7;">रङ १०</div>
+      <h2><span class="swatch" style="background: #ffffff;"></span>सेतो</h2>
+    </div>
+    <div class="art-frame">
+      <img src="10_white.svg" alt="दूधको गिलास समातेको बालक र हिउँमा उभिएको हिउँमानव" />
+    </div>
+    <div>
+      <p class="story">सेतो, सेतो, सेतो! हिउँमानव, फुरफुरे बादल, र एक गिलास दूध।</p>
+      <p class="prompt">गरेर हेरौँ: हात रगडेर हिउँको गोला बनाएको नाटक गर।</p>
+    </div>
+    <div class="page-number">पृष्ठ १०</div>
+  </section>
+
+</body>
+</html>
